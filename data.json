@@ -1,643 +1,118 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "publishers": [
-    {
-      "name": "講談社",
-      "titles": [
-        {
-          "title": "異世界魔王と召喚少女の奴隷魔術（31）",
-          "author": "福田 直叶/むらさき ゆきや/鶴崎 貴大",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0498/9784065460498_1_3.jpg?_ex=200x200",
-          "isbn": "9784065460498",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895620%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F055a316538e1380b92030a50c25b3ed2%2F"
-        },
-        {
-          "title": "WIND　BREAKER（28）",
-          "author": "にい さとる",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7184/9784065457184_1_3.jpg?_ex=200x200",
-          "isbn": "9784065457184",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896666%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F3ed94a5c49fa3bceae1c76376361f889%2F"
-        },
-        {
-          "title": "100万の命の上に俺は立っている（25）",
-          "author": "奈央 晃徳/山川 直輝",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1952/9784065461952_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461952",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896657%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc755d2b8ab743fa7887f28bdd7df57b7%2F"
-        },
-        {
-          "title": "FAIRY　TAIL　100　YEARS　QUEST（25）",
-          "author": "真島 ヒロ/上田 敦夫",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2089/9784065462089_1_3.jpg?_ex=200x200",
-          "isbn": "9784065462089",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896712%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5b664e9ee76f35f2941cab32f7a29d98%2F"
-        },
-        {
-          "title": "薫る花は凛と咲く（25）",
-          "author": "三香見 サカ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1822/9784065461822_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461822",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896677%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc5e00b29f0e3399b820cc587bccb7dff%2F"
-        },
-        {
-          "title": "時間停止勇者（23）",
-          "author": "光永 康則",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4212/9784065464212_1_2.jpg?_ex=200x200",
-          "isbn": "9784065464212",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895477%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Faba281e27af53826819bffd2628a25e3%2F"
-        },
-        {
-          "title": "29歳独身中堅冒険者の日常（23）",
-          "author": "奈良 一平",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2041/9784065462041_1_3.jpg?_ex=200x200",
-          "isbn": "9784065462041",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896708%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F76912f5931fc3c2b972d2e0e94622f88%2F"
-        },
-        {
-          "title": "ギルティサークル（23）",
-          "author": "山本 やみー/門馬 司",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1839/9784065461839_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461839",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896679%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F3c13aef38dd53a7bb5689757e86c4027%2F"
-        },
-        {
-          "title": "実は俺、最強でした？（22）",
-          "author": "高橋 愛/澄守 彩",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0528/9784065460528_1_3.jpg?_ex=200x200",
-          "isbn": "9784065460528",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895633%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F7aa6be3869393369aedac13b1cb29852%2F"
-        },
-        {
-          "title": "転生貴族、鑑定スキルで成り上がる　〜弱小領地を受け継いだので、優秀な人材を増やしていたら、最強領地になってた〜（22）",
-          "author": "井上 菜摘/未来人A/jimmy",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1969/9784065461969_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461969",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896662%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F9a6cdbcc7ea430ff8db8827cf6639aba%2F"
-        },
-        {
-          "title": "さわらないで小手指くん（18）",
-          "author": "シンジョウ タクヤ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1891/9784065461891_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461891",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896675%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Ff5c14d1712ee3fa8804f374ad7a724e6%2F"
-        },
-        {
-          "title": "落ちこぼれだった兄が実は最強　〜史上最強の勇者は転生し、学園で無自覚に無双する〜（17）",
-          "author": "村上 よしゆき/茨木野/あるてら",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0382/9784065460382_1_2.jpg?_ex=200x200",
-          "isbn": "9784065460382",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895613%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F2bc4b92c9c4337f2b810185ef0d8725a%2F"
-        },
-        {
-          "title": "杖と剣のウィストリア（17）",
-          "author": "大森 藤ノ/青井 聖",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1907/9784065461907_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461907",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896654%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F46cd0fcf47de3677bfcf4d51ce041109%2F"
-        },
-        {
-          "title": "世界最強の魔女、始めました　〜私だけ『攻略サイト』を見れる世界で自由に生きます〜（15）",
-          "author": "戸賀 環/坂木 持丸/riritto",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6910/9784065456910_1_3.jpg?_ex=200x200",
-          "isbn": "9784065456910",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895503%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fe90836cf1b6c308186a22a2c78c3b30d%2F"
-        },
-        {
-          "title": "魔術ギルド総帥〜生まれ変わって今更やり直す2度目の学院生活〜（15）",
-          "author": "望月 秋五郎/白石 新",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4526/9784065464526_1_3.jpg?_ex=200x200",
-          "isbn": "9784065464526",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896704%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F33c170668a5c35be8148064d7e0c2b02%2F"
-        },
-        {
-          "title": "辺境の薬師、都でSランク冒険者となる〜英雄村の少年がチート薬で無自覚無双〜（15）",
-          "author": "kakao/茨木野",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1853/9784065461853_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461853",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896680%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Ff43300d264b73026bf374e4109c1ad17%2F"
-        },
-        {
-          "title": "最強で最速の無限レベルアップ（14）　〜スキル【経験値1000倍】と【レベルフリー】でレベル上限の枷が外れた俺は無双する〜",
-          "author": "鳥羽田 航/シオヤマ 琴/トモゼロ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9188/9784065459188_1_2.jpg?_ex=200x200",
-          "isbn": "9784065459188",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18894842%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Ffce8f0c1645236c0b4e27d987a800e77%2F"
-        },
-        {
-          "title": "波うららかに、めおと日和（13）特装版",
-          "author": "西香 はち",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1587/9784065461587_1_2.jpg?_ex=200x200",
-          "isbn": "9784065461587",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18883909%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F0d1d3aac12513267a8f76416db569422%2F"
-        },
-        {
-          "title": "波うららかに、めおと日和（13）",
-          "author": "西香 はち",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1570/9784065461570_1_2.jpg?_ex=200x200",
-          "isbn": "9784065461570",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895638%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F0d1d3aac12513267a8f76416db569422%2F"
-        },
-        {
-          "title": "ブレス（10）",
-          "author": "園山 ゆきの",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0344/9784065460344_1_2.jpg?_ex=200x200",
-          "isbn": "9784065460344",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895643%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F983a23b66cc83eb18edf1346834c253a%2F"
-        },
-        {
-          "title": "地元のいじめっ子達に仕返ししようとしたら、別の戦いが始まった。（10）",
-          "author": "マツモト ケンゴ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0320/9784065460320_1_2.jpg?_ex=200x200",
-          "isbn": "9784065460320",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895641%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F36bb7f93785b39aabe5e4add96676472%2F"
-        },
-        {
-          "title": "戦隊タブー（10）",
-          "author": "TK2/エド・バルスト",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0900/9784065460900_1_2.jpg?_ex=200x200",
-          "isbn": "9784065460900",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895590%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc71683400847368dacc084249fae6604%2F"
-        },
-        {
-          "title": "魔女と傭兵（10）",
-          "author": "宮木 真人/超法規的かえる/叶世べんち",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1938/9784065461938_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461938",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896656%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fd57659b8d5bb34a78d8f8106c65f6e68%2F"
-        },
-        {
-          "title": "愛妻の裏アカ（10）",
-          "author": "MITA/図 イツク",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1877/9784065461877_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461877",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896673%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fea7a62d6b32434f0816eee63122afbc7%2F"
-        },
-        {
-          "title": "かみあそび！〜カードゲーマー少女の日常〜（9）",
-          "author": "文月 いつか/森 もりん",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3086/9784065463086_1_2.jpg?_ex=200x200",
-          "isbn": "9784065463086",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895465%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F16debfa6ad953184bbc0f88c27ca8748%2F"
-        },
-        {
-          "title": "あくまでクジャクの話です。（9）",
-          "author": "小出 もと貴",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4113/9784065464113_1_2.jpg?_ex=200x200",
-          "isbn": "9784065464113",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895472%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fca467a2b79013b5a8ca09d041bf579f5%2F"
-        },
-        {
-          "title": "ハードワーカー中田（9）",
-          "author": "内海 瀬戸",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2003/9784065462003_1_3.jpg?_ex=200x200",
-          "isbn": "9784065462003",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896715%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F6bc45b66cfdb3f108af033fee9122bb0%2F"
-        },
-        {
-          "title": "K-9　警視庁公安部公安第9課異能対策係（9）",
-          "author": "奧山 哲矢",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2072/9784065462072_1_3.jpg?_ex=200x200",
-          "isbn": "9784065462072",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896711%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fe014cb811a42312e8a7c1c52449a1495%2F"
-        },
-        {
-          "title": "バーサス（8）",
-          "author": "ONE/あずま 京太郎/bose",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0368/9784065460368_1_2.jpg?_ex=200x200",
-          "isbn": "9784065460368",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895644%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc05374d3124b31ab8f591d84a644171e%2F"
-        },
-        {
-          "title": "限界集落を脱村した錬金術士、都会で”最強”なのがバレまくる。〜老害どもにはいい加減愛想が尽きました〜（7）",
-          "author": "海空 りく/西田 拓矢",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0337/9784065460337_1_3.jpg?_ex=200x200",
-          "isbn": "9784065460337",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895642%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F6b525f5f0ca6361fb8f5eb5be2883ffe%2F"
-        },
-        {
-          "title": "彼は友達（6）",
-          "author": "浦野 月鼓",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2492/9784065462492_1_2.jpg?_ex=200x200",
-          "isbn": "9784065462492",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895674%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F8c18f0a9d8d73e5d83a0380e10dc9cc1%2F"
-        },
-        {
-          "title": "ゴミ以下だと追放された使用人、実は前世賢者です　〜史上最強の賢者、世界最高峰の学園に通う〜（6）",
-          "author": "夜分 長文/矢部 利恩/蔓木 鋼音",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1311/9784065451311_1_2.jpg?_ex=200x200",
-          "isbn": "9784065451311",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895702%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F2019619df92330fe8dba915f75a094a8%2F"
-        },
-        {
-          "title": "異世界グルメで成り上がり無双〜山に追放されたので、のんびりキャンプを楽しんでいたらいつの間にか強くなっていて、王侯貴族や実力者たちが俺を放っておいてくれません。一方、俺を追放した貴族たちは破滅が始まる〜（6）",
-          "author": "夜桜 ユノ/佐野 綾佑",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1945/9784065461945_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461945",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896658%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fdc8e5c42202733dca32e8f8d6cf50dca%2F"
-        },
-        {
-          "title": "復讐が足りない（5）",
-          "author": "冬野 梅子",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1488/9784065461488_1_2.jpg?_ex=200x200",
-          "isbn": "9784065461488",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895635%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F09b530561d963543ad022e91b07d1a69%2F"
-        },
-        {
-          "title": "お母さん冒険者、ログインボーナスでスキル【主婦】に目覚めました。週一貰えるチラシで冒険者生活頑張ります！（5）",
-          "author": "鴨川 新一/ユーコ/京一",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2027/9784065462027_1_3.jpg?_ex=200x200",
-          "isbn": "9784065462027",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896717%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F97d4df04ce063d63a1f40605831d8010%2F"
-        },
-        {
-          "title": "ひなたとひかり（4）",
-          "author": "べあろ/高杉 六花/万冬 しま",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7177/9784065457177_1_2.jpg?_ex=200x200",
-          "isbn": "9784065457177",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18883904%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F4c640a870d3d392a8bd4cd1639925783%2F"
-        },
-        {
-          "title": "あぶらぶ　夫婦でアブノーマルなラブしませんか？（4）",
-          "author": "ありしゃん",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5524/9784065455524_1_2.jpg?_ex=200x200",
-          "isbn": "9784065455524",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895526%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fa0457209f07333a384d3b7ec2a64deef%2F"
-        },
-        {
-          "title": "竜が呼んだ娘（4）",
-          "author": "浅井 蓮次/柏葉 幸子/佐竹 美保",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0443/9784065460443_1_2.jpg?_ex=200x200",
-          "isbn": "9784065460443",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895616%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fbbe684bc298230399146e8c8e3b3268c%2F"
-        },
-        {
-          "title": "昔取ったきねづかで…と言いながら無双する定食屋のおっさん、実は伝説のダンジョン攻略者（3）",
-          "author": "九頭 七尾/肝匠（Friendly Land）",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9140/9784065459140_1_2.jpg?_ex=200x200",
-          "isbn": "9784065459140",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18894850%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F556ab4df4899355e813f58c71be96e97%2F"
-        },
-        {
-          "title": "そして刹那は繰り返す（3）",
-          "author": "廣瀬 俊/七星 のる",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1914/9784065461914_1_2.jpg?_ex=200x200",
-          "isbn": "9784065461914",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896655%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fb5a01f17abc636d2a555ae64138e3779%2F"
-        },
-        {
-          "title": "学食ガール（2）",
-          "author": "杉本 萌",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4428/9784065454428_1_2.jpg?_ex=200x200",
-          "isbn": "9784065454428",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895512%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fda56be501238334e935323c225fbed24%2F"
-        },
-        {
-          "title": "黒魔女さんが通る！！（2）",
-          "author": "石崎 洋司/藤堂 ヤオ/藤田 香/亜沙美",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0504/9784065460504_1_3.jpg?_ex=200x200",
-          "isbn": "9784065460504",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895632%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F78fae1cc1e5337adbaccefa65864c34a%2F"
-        },
-        {
-          "title": "ユートピア・フーロンピア（2）",
-          "author": "坂ノ 睦",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0375/9784065460375_1_2.jpg?_ex=200x200",
-          "isbn": "9784065460375",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895645%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F10af5bc724f23e09b1931ff847a0c733%2F"
-        },
-        {
-          "title": "ぐうたらエルフののんびり異世界紀行（2）",
-          "author": "猫草 わた/合歓 鴻図/kimimaro/nyanya",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0412/9784065460412_1_2.jpg?_ex=200x200",
-          "isbn": "9784065460412",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895621%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F69beae13f3ea3cc1a4986191525c798b%2F"
-        },
-        {
-          "title": "新宿解消録テンチョウ　みいちゃんと山田さん外伝（2）",
-          "author": "船津 紳平/亜月 ねね",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0399/9784065460399_1_2.jpg?_ex=200x200",
-          "isbn": "9784065460399",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895615%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fba522a465c153206bafe1849f69cf782%2F"
-        },
-        {
-          "title": "帰命寺横丁の夏（2）",
-          "author": "八色 にゃん/柏葉 幸子/佐竹 美保",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0542/9784065460542_1_2.jpg?_ex=200x200",
-          "isbn": "9784065460542",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895627%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fdf9815160f4b3fdfb13813ccd03fd71c%2F"
-        },
-        {
-          "title": "ルドルフとイッパイアッテナ（2）",
-          "author": "斉藤 洋/三枝 えま/杉浦 範茂",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0481/9784065460481_1_2.jpg?_ex=200x200",
-          "isbn": "9784065460481",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895618%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fbd7dd5aa22563bc1b3b52b2c43532ca7%2F"
-        },
-        {
-          "title": "前世が最強魔導師だった俺、異世界魔法で無双する！（2）",
-          "author": "安康 マイ/シミズヒロノリ/kimimaro/刀 彼方",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1328/9784065451328_1_2.jpg?_ex=200x200",
-          "isbn": "9784065451328",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895703%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc4ef28f4540a31a78e40ebc343391132%2F"
-        },
-        {
-          "title": "一億年修行の無自覚剣聖〜ただの棒だと馬鹿にされた万能の神器と、極限の修行で生み出した『剣鬼』の人格で異世界を圧倒する〜（2）",
-          "author": "茨木野/汰遊たろ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2096/9784065462096_1_3.jpg?_ex=200x200",
-          "isbn": "9784065462096",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896714%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F0ed9bc8ee26131ae877d93d1a0f4d523%2F"
-        },
-        {
-          "title": "ゲーム開始前に死ぬモブ悪役皇子に転生した俺　〜推しヒロインの妹と幸せになるために最弱魔法【闇刃】を過剰な努力で極め抜いたら、最強のぶっ壊れ性能と化していた件〜（2）",
-          "author": "大窪 ともき/こはるんるん/いがやん",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1983/9784065461983_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461983",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896663%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fa9ff8cc430c03762b7c3bf8aaf0a999b%2F"
-        },
-        {
-          "title": "闇覚醒して主人公にボコされるかませ犬に憑依したが原作と違いすぎて戸惑ってる（2）",
-          "author": "三木モリ/機内/恋狸/kodamazon",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1884/9784065461884_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461884",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896674%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fe86ea2c313133e10a539cdf8cf47a959%2F"
-        },
-        {
-          "title": "八田未蘭と青春に上等！！（2）",
-          "author": "蓬莱 甘ナ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2065/9784065462065_1_3.jpg?_ex=200x200",
-          "isbn": "9784065462065",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896710%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fd578574c70743293840abdc3c7a94d17%2F"
-        },
-        {
-          "title": "ゲームが進むにつれてどんどん役目がなくなっていく脳筋キャラに転生した俺は、それでも物理を極めることにした（2）",
-          "author": "しんこせい/やぐるま島/万歳いち/福きつね",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1846/9784065461846_1_3.jpg?_ex=200x200",
-          "isbn": "9784065461846",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896681%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Ff6bf81f9a25139669661cf5673642b7b%2F"
-        },
-        {
-          "title": "シにかけ少女と蜘蛛王子（1）",
-          "author": "橋本 花鳥",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2263/9784065462263_1_3.jpg?_ex=200x200",
-          "isbn": "9784065462263",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18802986%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F8e6993ceed973cdeadea2cf9c8b3bbe7%2F"
-        },
-        {
-          "title": "弱くて可愛い君が好き（1）",
-          "author": "七津角 建介",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2232/9784065462232_1_3.jpg?_ex=200x200",
-          "isbn": "9784065462232",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18803686%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F643af7c27cfc391b88c26a86d8cc4249%2F"
-        },
-        {
-          "title": "ヒトの心が読める彼女の話（1）",
-          "author": "ちくわ。",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2720/9784065462720_1_3.jpg?_ex=200x200",
-          "isbn": "9784065462720",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18850641%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F0e07d5f2b71e3a7fbff5a56e7b1444ce%2F"
-        },
-        {
-          "title": "俺聖女　〜俺が聖女でお前が悪役令嬢　最強タッグで乙女ゲーム完全攻略いたしますわ〜（1）",
-          "author": "寺井 赤音",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9591/9784065459591_1_2.jpg?_ex=200x200",
-          "isbn": "9784065459591",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895628%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fea670567dae43000b49064a3f1649022%2F"
-        },
-        {
-          "title": "天と地の方程式（1）",
-          "author": "深山 和香/富安 陽子",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0870/9784065460870_1_3.jpg?_ex=200x200",
-          "isbn": "9784065460870",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895587%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F872bc53d481033d8882109eecdbe81a1%2F"
-        },
-        {
-          "title": "ZABAAAN（1）",
-          "author": "北風 とおる/梅丸 フミヒロ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2249/9784065462249_1_3.jpg?_ex=200x200",
-          "isbn": "9784065462249",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18896697%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F831ff939027f31beb352279d0c599586%2F"
-        },
-        {
-          "title": "クッキングパパ　スジ豆腐",
-          "author": "うえやま とち",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2430/9784065462430_1_2.jpg?_ex=200x200",
-          "isbn": "9784065462430",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18895670%2F",
-          "kindle": "",
-          "kobo": ""
-        }
-      ]
-    },
     {
       "name": "小学館",
       "titles": [
         {
-          "title": "薬屋のひとりごと〜猫猫の後宮謎解き手帳〜（23）",
-          "author": "日向 夏/倉田 三ノ路/しの とうこ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2546/9784091582546_1_43.jpg?_ex=200x200",
-          "isbn": "9784091582546",
+          "title": "数字であそぼ。（17）",
+          "author": "絹田 村子",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5846/9784098735846_1_26.jpg?_ex=200x200",
+          "isbn": "9784098735846",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18864390%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18864912%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Ff54e7d4d71993dcf8ccb82ebbd10b82d%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F2686880cc55838fc9cc423f5eeb87df2%2F"
         },
         {
-          "title": "薬屋のひとりごと〜猫猫の後宮謎解き手帳〜 23 ポストカードブック付き特装版",
-          "author": "日向 夏/倉田 三ノ路/しの とうこ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2492/9784099432492_1_44.jpg?_ex=200x200",
-          "isbn": "9784099432492",
+          "title": "この極道調教中につき（12）",
+          "author": "夜神 里奈",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5945/9784098735945_1_40.jpg?_ex=200x200",
+          "isbn": "9784098735945",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18864930%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18885057%2F",
           "kindle": "",
-          "kobo": ""
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fe8b369df55223f86adbaa46d4a0dede3%2F"
         },
         {
-          "title": "ドラえもん探究ワールド ことわざのひみつ",
-          "author": "藤子・F・ 不二雄",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2513/9784092592513_1_40.jpg?_ex=200x200",
-          "isbn": "9784092592513",
+          "title": "嘘つきな初恋〜王子様はドSホスト〜（10）",
+          "author": "鈴井 アラタ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5938/9784098735938_1_40.jpg?_ex=200x200",
+          "isbn": "9784098735938",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18891281%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18885056%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F0ce80651dae938ec8a48ff13c8034a50%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F99905f7d25d53e918b521344f07cc3c4%2F"
+        },
+        {
+          "title": "VSルパン（9）",
+          "author": "さいとう ちほ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5860/9784098735860_1_26.jpg?_ex=200x200",
+          "isbn": "9784098735860",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18867640%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F3fed1643901138778a58fe9439a02c57%2F"
+        },
+        {
+          "title": "煌燿国後宮譚 黒衣の守護（6）",
+          "author": "江平 洋巳",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5853/9784098735853_1_26.jpg?_ex=200x200",
+          "isbn": "9784098735853",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18885055%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fe7b18b221e4c32fa97cd94074c2b21ca%2F"
+        },
+        {
+          "title": "光の箱（5）",
+          "author": "衿沢 世衣子",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1240/9784091671240_1_21.jpg?_ex=200x200",
+          "isbn": "9784091671240",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18885054%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F77bbe738f43e3f06ac4c8b49f4f4331a%2F"
+        },
+        {
+          "title": "後宮の影公主 〜呪術師は謎を読む〜（3）",
+          "author": "三沢 ケイ/栗美 あい/武田 ほたる",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6621/9784098736621_1_20.jpg?_ex=200x200",
+          "isbn": "9784098736621",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18877990%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5aa4658a26e33e81b7bc9cd8bd55e7f6%2F"
+        },
+        {
+          "title": "999号室（2）",
+          "author": "南賀 なん",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1864/9784098641864_1_21.jpg?_ex=200x200",
+          "isbn": "9784098641864",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18885064%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Ff3f1af990ef433aaa7bb82a97c9ded18%2F"
+        },
+        {
+          "title": "3度捨てられた花嫁は呪いの軍人に嫁ぎたい（1）",
+          "author": "川瀬 あや",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6072/9784098736072_1_21.jpg?_ex=200x200",
+          "isbn": "9784098736072",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18867885%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5b90edc1270a3b9d95b51a5e3e06b01e%2F"
+        },
+        {
+          "title": "魔女と黒猫 家庭教師をしたら高慢な姫様に懐かれました（1）",
+          "author": "宮野美嘉/生倉 大福",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6614/9784098736614_1_17.jpg?_ex=200x200",
+          "isbn": "9784098736614",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18867956%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F71c8afec61a531ee885a2a9500f05e1a%2F"
+        },
+        {
+          "title": "顔に色を塗る 当麻ゆいこよみきり集",
+          "author": "当麻 ゆいこ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7154/9784098737154_1_27.jpg?_ex=200x200",
+          "isbn": "9784098737154",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18885058%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F9b7e614c116732378e029f30ef2df154%2F"
         }
       ]
     },
@@ -645,249 +120,594 @@
       "name": "KADOKAWA",
       "titles": [
         {
-          "title": "女子高生の無駄づかい　（17）",
-          "author": "ビーノ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1256/9784041181256_1_8.jpg?_ex=200x200",
-          "isbn": "9784041181256",
+          "title": "ソードアート・オンライン Re:Aincrad 7",
+          "author": "樹深/佐藤　ミト/川原　礫/abec",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6103/9784049526103_1_6.jpg?_ex=200x200",
+          "isbn": "9784049526103",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852312%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18871828%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc578653686c13630bba889570a02affa%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F363216107694308a9ad06919a768f3e5%2F"
         },
         {
-          "title": "ニッターズハイ！8",
-          "author": "猫田　ゆかり",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8843/9784041178843_1_11.jpg?_ex=200x200",
-          "isbn": "9784041178843",
+          "title": "今さらですが、幼なじみを好きになってしまいました3",
+          "author": "丸戸　史明/よむ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7331/9784046607331_1_12.jpg?_ex=200x200",
+          "isbn": "9784046607331",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18842764%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852373%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F363f4ac24bc83567915f21aa1f0e1727%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fe3d9ae8b12f93e96bc0cd6541bb073d3%2F"
         },
         {
-          "title": "転生した私は幼い女伯爵（3） 後見人の公爵に餌付けしながら、領地発展のために万能魔法で色々作るつもりです",
-          "author": "初野　ふみの/もーりんもも/呱々唄　七つ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8898/9784041178898_1_8.jpg?_ex=200x200",
-          "isbn": "9784041178898",
+          "title": "お酒のせいにはしませんから　2　百合×飲酒アンソロジー",
+          "author": "",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0747/9784041180747_1_4.jpg?_ex=200x200",
+          "isbn": "9784041180747",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18851687%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852418%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fa418318bb73d3f65bde25b01b22889ef%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F0a9a82680f2934ab9f1f5a44ec4d6d90%2F"
         },
         {
-          "title": "世界一可愛い私の幼馴染が隠れてVTuberをしているらしい　1",
-          "author": "岡野く仔/不和　二亜",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2581/9784049722581_1_10.jpg?_ex=200x200",
-          "isbn": "9784049722581",
+          "title": "レベル0の無能探索者と蔑まれても実は世界最強です 4 〜探索ランキング1位は謎の人〜",
+          "author": "てん/御峰。/竹花ノート",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5151/9784049525151_1_5.jpg?_ex=200x200",
+          "isbn": "9784049525151",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18843093%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18863668%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F634ef4d42dff3ea49d8414beab1cc8ef%2F"
-        },
-        {
-          "title": "小さくて可愛い文芸部の知的な先輩を、膝の上に乗せたら毎日座ってくるようになった　1",
-          "author": "甘露アメ/ゆめいげつ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3618/9784049723618_1_11.jpg?_ex=200x200",
-          "isbn": "9784049723618",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852461%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F01ed862521233a638c2b470f45a3c8db%2F"
-        },
-        {
-          "title": "凡人転生の努力無双　1 〜赤ちゃんの頃から努力してたらいつのまにか日本の未来を背負ってました〜",
-          "author": "佐々木　あかね/シクラメン/夕薙",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2956/9784049722956_1_7.jpg?_ex=200x200",
-          "isbn": "9784049722956",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18851666%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc19e0def38f23039b313f072f1f66ff6%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fa2e78f71034538d0b08a07fc7d961db9%2F"
         }
       ]
     },
     {
-      "name": "イカロス出版",
+      "name": "双葉社",
       "titles": [
         {
-          "title": "速水螺旋人の馬車馬大作戦bis 黒本 新装版",
-          "author": "速水螺旋人",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8283/9784802218283_1_4.jpg?_ex=200x200",
-          "isbn": "9784802218283",
+          "title": "腐男子召喚〜異世界で神獣にハメられました〜（14）",
+          "author": "藤咲もえ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2648/9784575382648_1_2.jpg?_ex=200x200",
+          "isbn": "9784575382648",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18843075%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852244%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fdee556ae760f3238b9e3304e8c701ebc%2F"
+        },
+        {
+          "title": "腐男子召喚〜異世界で神獣にハメられました〜【ドラマCD付き特装版】（14）",
+          "author": "藤咲もえ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2655/9784575382655_1_2.jpg?_ex=200x200",
+          "isbn": "9784575382655",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852249%2F",
+          "kindle": "",
+          "kobo": ""
+        },
+        {
+          "title": "だらしないです 堀田先生！（11）",
+          "author": "なかだまお",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3079/9784575863079_1_2.jpg?_ex=200x200",
+          "isbn": "9784575863079",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18850673%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc3ae9e870bd0327b8cd82f34b56d1aa4%2F"
+        },
+        {
+          "title": "新婚のいろはさん（10）",
+          "author": "ÖYSTER",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6352/9784575946352_1_2.jpg?_ex=200x200",
+          "isbn": "9784575946352",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18850562%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F2469e19b4b9e38b696a2beb4687a02be%2F"
+        },
+        {
+          "title": "「お前が代わりに死ね」と言われた私。妹の身代わりに冷酷な辺境伯のもとへ嫁ぎ、幸せを手に入れる（6）",
+          "author": "阿末りさ/しっぽタヌキ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4980/9784575424980_1_2.jpg?_ex=200x200",
+          "isbn": "9784575424980",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18716808%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F8caf6d0fa70e3455a891b503d14d588b%2F"
+        },
+        {
+          "title": "まめとむぎ（4）",
+          "author": "谷口菜津子",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1390/9784575441390_1_2.jpg?_ex=200x200",
+          "isbn": "9784575441390",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852220%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F4f5d97ded75c3eee91a80227ad802c71%2F"
+        },
+        {
+          "title": "本日の卜部さんと（4）",
+          "author": "ましまし",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1383/9784575441383_1_2.jpg?_ex=200x200",
+          "isbn": "9784575441383",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852222%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F08a23fc5f1a13de89ce263875135f07e%2F"
+        },
+        {
+          "title": "役立たずスキル【ログインボーナス】で捨てられた令嬢が、本当の幸せをつかむまで（4）",
+          "author": "雨宮なぐ子/碧井ウタ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5659/9784575425659_1_2.jpg?_ex=200x200",
+          "isbn": "9784575425659",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852353%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc1e26c4b6dd839ddaa1ede0c7ebffd67%2F"
+        },
+        {
+          "title": "身代わりで縁談に参加した愚妹の私、隣国の王子様に見初められました（4）",
+          "author": "菊海さら/日之影ソラ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5642/9784575425642_1_2.jpg?_ex=200x200",
+          "isbn": "9784575425642",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852352%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F7a86da6101bf3339a3f958a293c9ae26%2F"
+        },
+        {
+          "title": "怪怪ギギギギギ（3）",
+          "author": "うぐいす祥子",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3086/9784575863086_1_3.jpg?_ex=200x200",
+          "isbn": "9784575863086",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18850674%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F84de2c01a457350a9008f0b1a8fddb6c%2F"
+        },
+        {
+          "title": "魔鉱戦列（2）",
+          "author": "おもちゃの兵隊",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3048/9784575863048_1_2.jpg?_ex=200x200",
+          "isbn": "9784575863048",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18850689%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fe54ed50085e3357cbda7db9a96960508%2F"
+        },
+        {
+          "title": "天蓋のヴォールト（2）",
+          "author": "詩譜人",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3055/9784575863055_1_2.jpg?_ex=200x200",
+          "isbn": "9784575863055",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18850690%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F574fa9bda7f83dd69149effed4c9e973%2F"
+        },
+        {
+          "title": "オッターヴァ!!!　小さな手のピアニスト（2）",
+          "author": "芹澤知",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3031/9784575863031_1_2.jpg?_ex=200x200",
+          "isbn": "9784575863031",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18850688%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fd6c2fee7516b35129b08a69abce399d2%2F"
+        },
+        {
+          "title": "雪はともえに（2）",
+          "author": "田亀源五郎",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3024/9784575863024_1_2.jpg?_ex=200x200",
+          "isbn": "9784575863024",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18850687%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F568d6724d20c3a1d84e0762a21b38a81%2F"
+        },
+        {
+          "title": "赤髪エルフのお惣菜屋さん（2）",
+          "author": "イトカツ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3017/9784575863017_1_2.jpg?_ex=200x200",
+          "isbn": "9784575863017",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18850686%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F2511fd1001bd3223a890f0eb8cedaf31%2F"
+        },
+        {
+          "title": "転生幼女は両親の離婚を阻止して幸せになりたい！〜前世のオタク知識で推しの運命変えちゃいます〜（1）",
+          "author": "水都ミナト/捩花",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5628/9784575425628_1_2.jpg?_ex=200x200",
+          "isbn": "9784575425628",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852348%2F",
           "kindle": "",
           "kobo": ""
         }
       ]
     },
     {
-      "name": "日本文芸社",
+      "name": "マイクロマガジン社",
       "titles": [
         {
-          "title": "〜銀牙伝説〜レクイエム （13）",
-          "author": "高橋 よしひろ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4540/9784537174540_1_3.jpg?_ex=200x200",
-          "isbn": "9784537174540",
+          "title": "組長娘と世話係　17",
+          "author": "つきや",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0803/9784825000803_1_2.jpg?_ex=200x200",
+          "isbn": "9784825000803",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852931%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18812883%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F8d334fa66f7e3f2894cac5a8f52f99c6%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F78bef49ea4343d64850ab013d2fbdd2f%2F"
         }
       ]
     },
     {
-      "name": "星海社",
+      "name": "TOブックス",
       "titles": [
         {
-          "title": "徒然チルドレン　カラー版　11",
-          "author": "若林 稔弥",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2874/9784065462874_1_2.jpg?_ex=200x200",
-          "isbn": "9784065462874",
+          "title": "穏やか貴族の休暇のすすめ。＠COMIC 第16巻",
+          "author": "百地",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2179/9784868542179_1_3.jpg?_ex=200x200",
+          "isbn": "9784868542179",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18869093%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18843729%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fd76fc47671b83aa0b88b160524139e5f%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F49aac8a46b823ba5bca1722bc0ca725b%2F"
         },
         {
-          "title": "悪役令嬢の四畳半　6",
-          "author": "岡野 く仔",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2881/9784065462881_1_2.jpg?_ex=200x200",
-          "isbn": "9784065462881",
+          "title": "本好きの下剋上〜司書になるためには手段を選んでいられません〜第四部「貴族院の図書館を救いたい！13」（4-13）",
+          "author": "勝木光",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2186/9784868542186_1_3.jpg?_ex=200x200",
+          "isbn": "9784868542186",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18854764%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18825637%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fbf06b6e0912e3e4ca2d0b2142d1d0d88%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F8701124979e53123a2547d1f12d4adf1%2F"
         }
       ]
     },
     {
-      "name": "スクウェア・エニックス",
+      "name": "大誠社",
       "titles": [
         {
-          "title": "薬屋のひとりごと外伝 小蘭回想録（2）特装版　小冊子付き",
-          "author": "日向夏/七緒一綺/しのとうこ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9092/9784301009092_1_3.jpg?_ex=200x200",
-          "isbn": "9784301009092",
+          "title": "年の差十五の旦那様〜辺境伯の花嫁候補〜 6",
+          "author": "此林　ミサ/扇　レンナ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3122/9784865183122_1_3.jpg?_ex=200x200",
+          "isbn": "9784865183122",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18872073%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852239%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F3631a994330935a5b78bd8ea9b5836c5%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F3e4fc6fe3312365a80a8c7597155c719%2F"
         },
         {
-          "title": "薬屋のひとりごと外伝 小蘭回想録（2）",
-          "author": "日向夏/七緒一綺/しのとうこ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9085/9784301009085_1_2.jpg?_ex=200x200",
-          "isbn": "9784301009085",
+          "title": "年下彼を相続しました〜想定外の愛され契約結婚〜 3",
+          "author": "たきがわ珠生",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3139/9784865183139_1_3.jpg?_ex=200x200",
+          "isbn": "9784865183139",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18872075%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852243%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F56faa4b23f71348aa269cbea0477b449%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fb1ae87b3fffb3b8e92954f31e2a76b00%2F"
+        },
+        {
+          "title": "待てば甘露の日和あり〜大正零落華族のとりかえ婚〜 1",
+          "author": "小倉アズキ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3146/9784865183146_1_3.jpg?_ex=200x200",
+          "isbn": "9784865183146",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852241%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5f4ef691842f3be08c2e3bca6035181d%2F"
         }
       ]
     },
     {
-      "name": "新潮社",
+      "name": "ハーパーコリンズ・ジャパン",
       "titles": [
         {
-          "title": "死役所 29",
-          "author": "あずみきし",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0121/9784107730121_1_14.jpg?_ex=200x200",
-          "isbn": "9784107730121",
+          "title": "クリスマス嫌いの億万長者",
+          "author": "一重夕子/キャロル・モーティマー",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1808/9784302131808_1_2.jpg?_ex=200x200",
+          "isbn": "9784302131808",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18888337%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852979%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F8b8f4f075c0b3c66a2c6620554106d97%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fee5b44b66ab83c1ea3f9b7df54244b21%2F"
         },
         {
-          "title": "怪獣自衛隊 25",
-          "author": "井上 淳哉/白土 晴一",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0114/9784107730114_1_14.jpg?_ex=200x200",
-          "isbn": "9784107730114",
+          "title": "イブは憂鬱",
+          "author": "藤田和子/リアン・バンクス",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1778/9784302131778_1_2.jpg?_ex=200x200",
+          "isbn": "9784302131778",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18888335%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852993%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F001061c2fd9734559af6f293c8a7443e%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fe77001127e0833c6b1692306c29e0e77%2F"
         },
         {
-          "title": "今日から始める幼なじみ 18",
-          "author": "帯屋 ミドリ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0107/9784107730107_1_14.jpg?_ex=200x200",
-          "isbn": "9784107730107",
+          "title": "聖夜に捨てられた乙女",
+          "author": "OH太/ジェニー・ルーカス",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1822/9784302131822_1_2.jpg?_ex=200x200",
+          "isbn": "9784302131822",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18888336%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18853004%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F594d35f21b983956a243f886fec79f30%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5a0c3c9c20e63b67bb501901b614f50c%2F"
         },
         {
-          "title": "売国機関 14",
-          "author": "カルロ・ゼン/品 佳直",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0091/9784107730091_1_14.jpg?_ex=200x200",
-          "isbn": "9784107730091",
+          "title": "七年越しのプロポーズ",
+          "author": "中村理恵/クレア・コネリー",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1815/9784302131815_1_2.jpg?_ex=200x200",
+          "isbn": "9784302131815",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18888326%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18853003%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F82f97e1c1043389eb6b685cd074b06b2%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F3b816827609230719e1f19618d2fa6a6%2F"
+        }
+      ]
+    },
+    {
+      "name": "秋水社",
+      "titles": [
+        {
+          "title": "この美少年、猛獣でした（5）",
+          "author": "きらた",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2804/9784867782804_1_2.jpg?_ex=200x200",
+          "isbn": "9784867782804",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852953%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5a62f3bffce33208aec134a938d97127%2F"
+        }
+      ]
+    },
+    {
+      "name": "風涛社",
+      "titles": [
+        {
+          "title": "売られた聖女は異郷の王の愛を得る（1）",
+          "author": "春咲なつね/乙原ゆん/ここあ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4757/9784892194757_1_2.jpg?_ex=200x200",
+          "isbn": "9784892194757",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18852951%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F6b00a9077d9f3dbdb41284cc0611a445%2F"
+        }
+      ]
+    },
+    {
+      "name": "海王社",
+      "titles": [
+        {
+          "title": "后と河（3）",
+          "author": "山中ヒコ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8669/9784796418669_1_2.jpg?_ex=200x200",
+          "isbn": "9784796418669",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18854141%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc8c36a0c4dab362fa6e99d62921f6aa4%2F"
         },
         {
-          "title": "カヤちゃんはコワくない 10",
-          "author": "百合太郎",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0084/9784107730084_1_14.jpg?_ex=200x200",
-          "isbn": "9784107730084",
+          "title": "まなざしは閃光（2）",
+          "author": "篠芽ゆひ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8652/9784796418652_1_5.jpg?_ex=200x200",
+          "isbn": "9784796418652",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18888328%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18854142%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc8953873b95238888e12dd46c05bd6dd%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fd53f15ab6dee31e8acb24daf73bcb545%2F"
         },
         {
-          "title": "ガールクラッシュ 6",
-          "author": "タヤマ 碧",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9279/9784107729279_1_14.jpg?_ex=200x200",
-          "isbn": "9784107729279",
+          "title": "カムバック・スタートアゲイン",
+          "author": "三栖よこ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8676/9784796418676_1_5.jpg?_ex=200x200",
+          "isbn": "9784796418676",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18888325%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18854144%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fae2e011aa1213267bb19f3b05d94182a%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F1cc10506e5e533f3a4ef2e51f8fa12e3%2F"
         },
         {
-          "title": "ニクバミホネギシミ 6",
-          "author": "パレゴリック",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0077/9784107730077_1_14.jpg?_ex=200x200",
-          "isbn": "9784107730077",
+          "title": "ドミネーションネオンナイト",
+          "author": "天王寺ミオ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8683/9784796418683_1_5.jpg?_ex=200x200",
+          "isbn": "9784796418683",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18888327%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18854143%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fded104aae62b30d18398c7687503bad0%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F739648d150c93f92853b091e98cb026d%2F"
         },
         {
-          "title": "ドルおじ ＃ドールに沼ったおじさんの話 5",
-          "author": "さとうはるみ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0060/9784107730060_1_14.jpg?_ex=200x200",
-          "isbn": "9784107730060",
+          "title": "おしかけ人魚の恋煩い",
+          "author": "秋鮭こぐま",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8690/9784796418690_1_5.jpg?_ex=200x200",
+          "isbn": "9784796418690",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18888330%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18854146%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F25ee92203d8534548a4e6e9fe2b21acd%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F3f0a690cda59394ea9768ed0987fe6e8%2F"
         },
         {
-          "title": "花神遊戯伝 〜異世界で溺愛と思いきや、厄災だらけで前途多難！？〜 3",
-          "author": "片倉 みっき/糸森 環/鳴海 ゆき",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0138/9784107730138_1_14.jpg?_ex=200x200",
-          "isbn": "9784107730138",
+          "title": "はたメーワクだけど気持ちイイ",
+          "author": "桃ノ李子",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8713/9784796418713_1_5.jpg?_ex=200x200",
+          "isbn": "9784796418713",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18888334%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18854155%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5fc137460db83a3f93f70ca87a718202%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F7bdf13a28f3c3c19a2c1714d18d9c75a%2F"
         },
         {
-          "title": "事故物件で猫を飼う 2",
-          "author": "澤部 なみ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0053/9784107730053_1_14.jpg?_ex=200x200",
-          "isbn": "9784107730053",
+          "title": "裏表メルトベイビー",
+          "author": "穂高へき",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8706/9784796418706_1_2.jpg?_ex=200x200",
+          "isbn": "9784796418706",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18888329%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18854153%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F39ee2a049dbb3f3ba10c8253c030d235%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F01e0152d917f3bc1849a372455f4710a%2F"
+        }
+      ]
+    },
+    {
+      "name": "ぶんか社",
+      "titles": [
+        {
+          "title": "異世界召喚されたけど、俺はいらないらしいので、美少女ちゃんたち引き連れて、異世界と日本で楽しく過ごします。（3）",
+          "author": "ユウキチ./灰色こうり",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2500/9784821112500_1_4.jpg?_ex=200x200",
+          "isbn": "9784821112500",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18854122%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Ffc442d93bc8e3d99865426b67f4f622d%2F"
+        }
+      ]
+    },
+    {
+      "name": "小学館クリエイティブ",
+      "titles": [
+        {
+          "title": "嫁入りのススメ9",
+          "author": "福嶋ユッカ",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6558/9784778086558_1_2.jpg?_ex=200x200",
+          "isbn": "9784778086558",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18862129%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F97d593d310303d03b93aba34ea6ee882%2F"
+        }
+      ]
+    },
+    {
+      "name": "マッグガーデン",
+      "titles": [
+        {
+          "title": "ふかふかダンジョン攻略記〜俺の異世界転生冒険譚〜（21）",
+          "author": "KAKERU",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8458/9784800018458_1_2.jpg?_ex=200x200",
+          "isbn": "9784800018458",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18872134%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fc8d7dbc7186e3c1b8ff3e39d702790bc%2F"
+        },
+        {
+          "title": "迷宮ブラックカンパニー（15）",
+          "author": "安村洋平",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8465/9784800018465_1_2.jpg?_ex=200x200",
+          "isbn": "9784800018465",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18872135%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F74f58e2b3b713fa8bd9c70c20da0a75c%2F"
+        }
+      ]
+    },
+    {
+      "name": "リブレ",
+      "titles": [
+        {
+          "title": "サイレントノイズ 3",
+          "author": "いちかわ 壱",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0688/9784799780688_1_3.jpg?_ex=200x200",
+          "isbn": "9784799780688",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18875275%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fe92b35fad2443dc0a3e7f9ba9b44e9b7%2F"
+        },
+        {
+          "title": "氷の公子の閨教育係",
+          "author": "八千代 ハル",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0701/9784799780701_1_3.jpg?_ex=200x200",
+          "isbn": "9784799780701",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18875272%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5a9a3d861f473b46a895a9c32ab32148%2F"
+        },
+        {
+          "title": "はるが幸う恋になれ",
+          "author": "楢島 さち",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0671/9784799780671_1_3.jpg?_ex=200x200",
+          "isbn": "9784799780671",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18875276%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F941006551ff93358bad6dd1dfe376d88%2F"
+        },
+        {
+          "title": "残業ゼロで始まる溺愛トリップ",
+          "author": "世津",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0695/9784799780695_1_5.jpg?_ex=200x200",
+          "isbn": "9784799780695",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18875274%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Ffd592f6682fd3ba48784be92673e9c7a%2F"
+        }
+      ]
+    },
+    {
+      "name": "A3",
+      "titles": [
+        {
+          "title": "オオカミ王子の発情お世話係 甘咬み求愛からは逃げられない!?（2）",
+          "author": "権田原/茜たま",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4771/9784892194771_1_2.jpg?_ex=200x200",
+          "isbn": "9784892194771",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18883117%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fba293dcbc5bc3b1f8b1d38f0f2be9516%2F"
+        }
+      ]
+    },
+    {
+      "name": "英和出版社",
+      "titles": [
+        {
+          "title": "身長差35cm、野獣系幼なじみとむさぼりルームシェア 3",
+          "author": "至田けい",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2250/9784815562250_1_2.jpg?_ex=200x200",
+          "isbn": "9784815562250",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18884876%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5114d20fa23d3d1da434f6e297464766%2F"
+        }
+      ]
+    },
+    {
+      "name": "コスミック出版",
+      "titles": [
+        {
+          "title": "異世界料理で子育てしながらレベルアップ！3〜ケモミミ幼児とのんびり冒険します〜",
+          "author": "サクヤ カイシ/桑原 伶依",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3142/9784774733142.gif?_ex=200x200",
+          "isbn": "9784774733142",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18884873%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Faa6bac4d3d5a39f49c1a8e83ef38b3af%2F"
+        }
+      ]
+    },
+    {
+      "name": "三交社",
+      "titles": [
+        {
+          "title": "あのね、あむね",
+          "author": "まれちゃん",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1409/9784815531409_1_2.jpg?_ex=200x200",
+          "isbn": "9784815531409",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18884874%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F5d6436e387d833e4b14563b32821f7ab%2F"
         }
       ]
     }
