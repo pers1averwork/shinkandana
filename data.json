@@ -1,78 +1,113 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "publishers": [
     {
-      "name": "オーバーラップ",
+      "name": "KADOKAWA",
       "titles": [
         {
-          "title": "最凶の支援職【話術士】である俺は世界最強クランを従える 13",
-          "author": "やもりちゃん/じゃき",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9882/9784824019882_1_2.jpg?_ex=200x200",
-          "isbn": "9784824019882",
+          "title": "嵐に舞うプシュケ3",
+          "author": "おむ・ザ・ライス",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5700/9784049525700_1_7.jpg?_ex=200x200",
+          "isbn": "9784049525700",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18912560%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18872066%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fbcaf4808d70e375cb3d385477e66aa0c%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F30fb555d6ca93e33b811d62d593028be%2F"
+        }
+      ]
+    },
+    {
+      "name": "芳文社",
+      "titles": [
+        {
+          "title": "元祖！コボちゃん　5",
+          "author": "植田まさし",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0622/9784832210622_1_3.jpg?_ex=200x200",
+          "isbn": "9784832210622",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18841938%2F",
+          "kindle": "",
+          "kobo": ""
+        }
+      ]
+    },
+    {
+      "name": "少年画報社",
+      "titles": [
+        {
+          "title": "外道外伝　2",
+          "author": "渡邊 ダイスケ/楠本 哲",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3529/9784785983529_1_2.jpg?_ex=200x200",
+          "isbn": "9784785983529",
+          "amazon": "",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18864290%2F",
+          "kindle": "",
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Feda0ad64d995357fac9cf3327db614a0%2F"
         },
         {
-          "title": "死ぬ運命にある悪役令嬢の兄に転生したので、妹を育てて未来を変えたいと思います 4",
-          "author": "石見翔子/泉里侑希/タムラヨウ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9875/9784824019875.jpg?_ex=200x200",
-          "isbn": "9784824019875",
+          "title": "しばいづけ　1",
+          "author": "田中 現兎",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3543/9784785983543_1_2.jpg?_ex=200x200",
+          "isbn": "9784785983543",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18912561%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18864284%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Ffa5666ae69483cea904b8647d975e0a5%2F"
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F478c088d466c3d17b17ec5998b443c09%2F"
         },
         {
-          "title": "異世界から帰ってきた勇者であるオレが歌舞伎町で王になる話 2",
-          "author": "でこぼこちゃんぷるー",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9844/9784824019844.jpg?_ex=200x200",
-          "isbn": "9784824019844",
+          "title": "先生の罪と痕 1",
+          "author": "東洋 トタン",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3550/9784785983550_1_3.jpg?_ex=200x200",
+          "isbn": "9784785983550",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18912559%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18864285%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F6d7bd0d2590331308343f0fa376c8458%2F"
-        },
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fe4c3d1ac38853f3cb30ddb73eddb726c%2F"
+        }
+      ]
+    },
+    {
+      "name": "ソラジマ",
+      "titles": [
         {
-          "title": "必殺令嬢リーゼ 1　〜転生した最強の殺し屋は、闇を纏う悪役令嬢となる〜",
-          "author": "うがつまつき",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9837/9784824019837.jpg?_ex=200x200",
-          "isbn": "9784824019837",
+          "title": "千鶴の夜明け〜わたしに一途な旦那さま〜（第5巻）",
+          "author": "天壱",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0208/9784911760208_1_73.jpg?_ex=200x200",
+          "isbn": "9784911760208",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18912567%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18867914%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F566f2622ec5e3b369d4db87c3b32c8da%2F"
-        },
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F0ad9932e05363f76bd9b7b3a39dd5ada%2F"
+        }
+      ]
+    },
+    {
+      "name": "モーターマガジン社",
+      "titles": [
         {
-          "title": "異種族恋愛相談所！ 1　〜人間と魔族の恋愛お手伝いします〜",
-          "author": "日野アラシ",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9820/9784824019820.jpg?_ex=200x200",
-          "isbn": "9784824019820",
+          "title": "HAL'S MOTO FINAL",
+          "author": "東本昌平",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7704/9784862797704_1_3.jpg?_ex=200x200",
+          "isbn": "9784862797704",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18912563%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18906925%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F19544038502e3775a25f437d39f98ec1%2F"
-        },
+          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F891f933dc1c63a1eb315bcd7c4e20389%2F"
+        }
+      ]
+    },
+    {
+      "name": "リイド社",
+      "titles": [
         {
-          "title": "大草原の小さな領主 3　〜元廃ゲーマーな転生幼女の楽しいハードモード辺境開拓記〜",
-          "author": "きし晴護/赤村 咲/ハナモト",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9851/9784824019851.jpg?_ex=200x200",
-          "isbn": "9784824019851",
+          "title": "天涯の武士　小栗忠順　日本の未来を創った幕臣　序の巻　危急篇",
+          "author": "木村直巳",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2671/9784845872671_1_2.jpg?_ex=200x200",
+          "isbn": "9784845872671",
           "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18912558%2F",
+          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18935379%2F",
           "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2Fa0ed42fbc6853954905d5386f7213a55%2F"
-        },
-        {
-          "title": "バズれアリス 3　【追放聖女】応援（いいね）や祈り（スパチャ）が力になるので動画配信やってみます！【異世界⇒日本】",
-          "author": "ねこでる/富士伸太/はる雪",
-          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9868/9784824019868.jpg?_ex=200x200",
-          "isbn": "9784824019868",
-          "amazon": "",
-          "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q072n.e5b0je86.g00q072n.e5b0k433/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18912562%2F",
-          "kindle": "",
-          "kobo": "https://hb.afl.rakuten.co.jp/hgc/g00reb4n.e5b0j7c8.g00reb4n.e5b0k622/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frk%2F54c5674c92ae353493e1fbcdaa466310%2F"
+          "kobo": ""
         }
       ]
     }
